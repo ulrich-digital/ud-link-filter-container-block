@@ -1,0 +1,15 @@
+{
+    "apiVersion": 2,
+    "name": "ud/ud-link-filter-container-block",
+    "title": "Link Filter Container",
+    "category": "widgets",
+    "icon": "list-view",
+    "description": "Container for link blocks that are filtered via Isotope.",
+    "supports": {
+        "html": false
+    },
+    "editorScript": "file:./index.js",
+    "editorStyle": "file:./style.css",
+    "style": "file:./frontend.css",
+    "viewScript": "file:./frontend.js"
+}

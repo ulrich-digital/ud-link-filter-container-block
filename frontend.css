@@ -1,0 +1,32 @@
+.link-block-container {
+	position: relative;
+	overflow-x: hidden;
+	margin-top: 1rem;
+	margin-bottom: 1rem;
+}
+
+.link-block-container .wp-block-ud-link-block {
+	display: flex;
+	overflow: hidden;
+	padding: 5px;
+}
+
+.link-block-container .wp-block-ud-link-block a {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	font-size: 1rem;
+	padding: 4px 10px;
+	border-radius: 1rem;
+	background-color: white;
+}
+
+.link-block-container .wp-block-ud-link-block .ud-link-block__title {
+	margin-bottom: 0;
+	font-size: 0.9rem;
+}
+
+.link-block-container .wp-block-ud-link-block a svg {
+	width: 0.8rem;
+	height: auto;
+}
